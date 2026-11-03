@@ -21,3 +21,6 @@ Temperature- 20-30 degree celsius
 Humidity-    45-55 percent
 
 Pressure-    12-18 pascals
+
+https://github.com/user-attachments/assets/dbc33f59-9881-4860-92eb-e9c6167dea13
+
